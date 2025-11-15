@@ -1,0 +1,41 @@
+:root {
+  --primary: #2C3E50;
+  --accent: #3498DB;
+  --bg: #F8F9FA;
+  --text: #2C3E50;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid #eee;
+  padding: 20px;
+}
+
+section {
+  padding: 70px 100px;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 6px;
+  border: none;
+  transition: .3s;
+}
+button:hover {
+  background: #217dbb;
+}
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}

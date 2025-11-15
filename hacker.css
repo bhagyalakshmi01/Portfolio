@@ -1,0 +1,40 @@
+:root {
+  --bg: #000;
+  --text: #00ff41;
+  --box: #001a0d;
+}
+
+body {
+  background: var(--bg);
+  font-family: "Courier New", monospace;
+  color: var(--text);
+}
+
+header {
+  background: #001100;
+  padding: 20px;
+  border-bottom: 1px solid var(--text);
+}
+
+section {
+  padding: 70px;
+}
+
+.card {
+  background: var(--box);
+  border: 1px solid var(--text);
+  padding: 25px;
+  border-radius: 8px;
+}
+
+button {
+  background: var(--text);
+  color: black;
+  padding: 10px 25px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover {
+  background: #00cc33;
+}

@@ -1,0 +1,43 @@
+:root {
+  --bg: #0d0221;
+  --neon: #08fdd8;
+  --pink: #ff00c8;
+}
+
+body {
+  background: var(--bg);
+  font-family: "Orbitron", sans-serif;
+  color: var(--neon);
+}
+
+header {
+  padding: 25px;
+  border-bottom: 2px solid var(--neon);
+  text-shadow: 0 0 10px var(--neon);
+}
+
+section {
+  padding: 80px;
+}
+
+.card {
+  border: 2px solid var(--pink);
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 0 15px var(--pink);
+}
+
+button {
+  background: var(--pink);
+  color: #fff;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 50px;
+  font-weight: bold;
+  text-shadow: 0 0 10px white;
+  box-shadow: 0 0 20px var(--neon);
+}
+button:hover {
+  background: var(--neon);
+  color: black;
+}
